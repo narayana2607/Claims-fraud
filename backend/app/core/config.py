@@ -12,7 +12,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
 class Settings(BaseSettings):
-    app_name: str = "Claims FWA Risk API"
+    app_name: str = "Claims FWA Risk API (G.V.Sai Shashank)"
     app_version: str = "1.0.0"
     api_prefix: str = "/api/v1"
     environment: str = "development"

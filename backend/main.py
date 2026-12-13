@@ -12,7 +12,7 @@ from backend.api.chat import router as rag_router
 app = FastAPI(
     title=settings.app_name,
     version=settings.app_version,
-    description="Healthcare Claims FWA Risk API backend",
+    description="Healthcare Claims FWA Risk API backend — college project by G.V.Sai Shashank",
 )
 
 app.add_middleware(

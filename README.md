@@ -2,7 +2,7 @@
 
 An AI-powered **healthcare insurance payment-integrity system** that analyzes claim and provider-level patterns to identify potentially suspicious billing behavior, explain why a claim or provider appears high-risk, and prioritize cases for investigation.
 
-> **Cognizant Hackathon — Claims / Payment Integrity Use Case**
+> **College Project** · Developed by **G.V.Sai Shashank** · Claims / Payment Integrity Use Case
 
 ---
 
@@ -497,22 +497,13 @@ The investigator can then decide whether to **Investigate**, **Review**, or **Mo
 ## 👥 Team
 
 **Team Number:** 7
-**Team Name:** Tech Vanguard
+## Project attribution
 
-**Team Members:**
-
-| Name | Register No. |
+| Field | Details |
 |---|---|
-| Abisha K M | 111723201002 |
-| Kaviya Priya S | 111723201050 |
-| Kavya S | 111723201051 |
-| N Saranya | 111723201070 |
-| S M Pooja Shree | 111723201085 |
-| Y. Sanvi Reddy | 111723201113 |
-| N. Sri Nakshatra | 111723201117 |
-| M. Nitheesha | 111723201121 |
+| **Project type** | College project |
+| **Developer** | G.V.Sai Shashank |
+| **Domain** | Healthcare claims Fraud, Waste & Abuse (FWA) / payment integrity |
+| **Repository** | https://github.com/narayana2607/Claims-fraud.git |
 
-**Faculty Mentors:** Dr. P. Shoba Rani, Dr. Muthazhagan B
-**Alumni Mentor:** Prathiksha
-
-This project was developed as part of the **Cognizant Hackathon 2026**.
+This project was developed by **G.V.Sai Shashank** as a **college project**.

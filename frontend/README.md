@@ -1,5 +1,7 @@
 # FWA Investigation Workbench
 
+College project by **G.V.Sai Shashank**.
+
 Temporary React + Vite frontend shell for the healthcare claims FWA platform. It consumes the existing FastAPI contracts and keeps API calls in `src/api/client.js` so the eventual frontend can replace the presentation layer without changing backend code.
 
 ## Run

@@ -1,5 +1,7 @@
 # SETUP — start here
 
+College project by **G.V.Sai Shashank** — Claims Fraud, Waste & Abuse Risk Detector.
+
 Follow these in order. Nothing to edit except one line (your API key).
 
 ---

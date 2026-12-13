@@ -1,5 +1,7 @@
 # Backend API
 
+College project by **G.V.Sai Shashank**.
+
 This backend exposes the investigation queue, claim detail/report endpoints, and provider evidence surface for the FWA detector.
 
 ## Local run

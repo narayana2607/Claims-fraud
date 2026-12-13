@@ -2,8 +2,8 @@
 
 ## Project Context
 
-This module is the **Multi-Agent Investigation layer** of our Cognizant
-Hackathon 2026 healthcare/Medicare fraud detection system.
+This module is the **Multi-Agent Investigation layer** of the college project
+**Claims Fraud, Waste & Abuse Risk Detector** by **G.V.Sai Shashank**.
 
 The upstream ML modules produce claim-level and provider-level
 anomaly/risk signals. This module turns those signals into a
